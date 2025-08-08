@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "p:/practice/Beecrowd/BEGINNER",
-      "program": "p:/practice/Beecrowd/BEGINNER/build/Debug/outDebug",
+      "cwd": "p:/practice/Beecrowd/pp",
+      "program": "p:/practice/Beecrowd/pp/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
